@@ -7,7 +7,6 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import pageobjects.LoginPage;
-import pageobjects.MainPage;
 import pageobjects.RegistrationPage;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -18,7 +17,6 @@ public class RegistrationTest extends BaseTest{
     private User user;
     private UserSteps userSteps;
     private LoginPage loginPage;
-    private MainPage mainPage;
 
     @BeforeEach
     void openRegistrationPage(){
@@ -26,7 +24,6 @@ public class RegistrationTest extends BaseTest{
         registrationPage = new RegistrationPage(driver);
         registrationPage.openRegistrationPage();
         loginPage = new LoginPage(driver);
-        mainPage = new MainPage(driver);
     }
 
     @AfterEach
